@@ -5,7 +5,7 @@
 <parameter name="Browsers" value="Chrome"></parameter>
 	<test thread-count="5" name="Test">
 		<classes>
-			<class name="loginScript.HomeTest">
+			<class name="loginScript.AdminUsersTest">
 				<!--<methods>
 			 		<include name="varifyLoginWithValidCredentials"></include> 
 					<include name="varifyLoginWithInvalidCredentials"></include>

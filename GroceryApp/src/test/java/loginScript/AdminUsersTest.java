@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import demoPackage.Base;
 import pages.AdminUsersPage;
 import pages.HomePage;
@@ -62,7 +63,7 @@ public void varifyWhetherUserIsAbleToSearchAdminUsers() throws IOException {
 	
 	String actualResult = au.varifyUserNameIsDisplayed();
 	String expectedResult="Ajmi";
-	Assert.assertEquals(actualResult, expectedResult, "User name Found");
+	Assert.assertEquals(actualResult, expectedResult, Constant.VALID_CRED_ERRORAdminUserSearch);
 	/*
 	String actualResult = au.varifyUserTYpeIsDisplayed();
 	String expectedResult="Staff";

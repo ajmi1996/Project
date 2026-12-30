@@ -7,8 +7,12 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.Select;
 
+import utilities.PageUtility;
+
 public class AdminUsersPage {
 	public WebDriver driver;
+	
+	PageUtility pu = new PageUtility();
 
 	public AdminUsersPage(WebDriver driver) {
 		this.driver= driver;
@@ -29,8 +33,10 @@ public class AdminUsersPage {
 	}
 	@FindBy(id="user_type")WebElement UserType;
 	public void SelectUserType() {
-		Select s = new Select(UserType);
-		s.selectByValue("staff");
+		
+		pu.selectDragDropWithValue(UserType, "staff");
+		//Select s = new Select(UserType);
+		//s.selectByValue("staff");
 		
 	}
 	@FindBy(name="Create")WebElement clickSave;
@@ -53,8 +59,9 @@ public class AdminUsersPage {
 	}
 	@FindBy(id="ut")WebElement UserTypeU;
 	public void UserTypeD() {
-		Select s = new Select(UserTypeU);
-		s.selectByValue("staff");
+		pu.selectDragDropWithValue(UserTypeU, "staff");
+		//Select s = new Select(UserTypeU);
+		//s.selectByValue("staff");
 		
 	}
 	//@FindBy(xpath="//a[normalize-space()='sr']")WebElement clickSearchBtn;

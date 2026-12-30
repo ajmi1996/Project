@@ -5,6 +5,7 @@ import java.io.IOException;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import constant.Constant;
 import demoPackage.Base;
 import pages.HomePage;
 import pages.Loginpage;
@@ -81,7 +82,7 @@ public class ManageDeliveryBoyTest extends Base{
 		
 		String actualResult = mp.VarifyDBNameIsDisplayed();
 		String expectedResult="JackGeorge";
-		Assert.assertEquals(actualResult, expectedResult, "Unable to search delivery boy");
+		Assert.assertEquals(actualResult, expectedResult, Constant.VALID_CRED_ERRORManageDeliveryBoy);
 	}
 		
 }

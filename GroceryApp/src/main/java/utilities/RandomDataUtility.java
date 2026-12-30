@@ -30,4 +30,13 @@ public class RandomDataUtility {
 	public String GeneratePhoneNumber() {
 		return f.phoneNumber().cellPhone();
 	}
+	public String GenerateRandomTitle() {
+		return f.book().title();
+	}
+	public String GenerateRandomDescription() {
+		return f.lorem().sentence();
+	}public String GenerateRandomPage() {
+		return f.lorem().paragraph();
+	}
+
 }

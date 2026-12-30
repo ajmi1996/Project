@@ -19,17 +19,20 @@ public class Loginpage {
 		
 	}
 	@FindBy(name="username")WebElement userName;
-	public void TypeUserName(String uName) {
+	public Loginpage TypeUserName(String uName) {
 		userName.sendKeys(uName);
+		return this;
 	}
 	@FindBy(name="password")WebElement passWord;
-	public void TypePassword(String Pass) {
+	public Loginpage TypePassword(String Pass) {
 		passWord.sendKeys(Pass);
+		return this;
 	}
 	@FindBy(tagName="button")WebElement loginButton;
-	public void ClickLoginButton() {
+	public HomePage ClickLoginButton() {
 		wu.waitUntilElementToBeClickable(driver, loginButton);
 		loginButton.click();
+		return new HomePage(driver);
 	}
 	@FindBy(linkText="Dashboard")WebElement dashboard;
 	public boolean varifyDashboardDisplayed() {

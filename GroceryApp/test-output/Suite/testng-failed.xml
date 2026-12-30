@@ -7,13 +7,14 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="loginScript.AdminUsersTest">
+      <class name="loginScript.ManagePagesTest">
         <methods>
           <include name="initializeBrowser"/>
           <include name="closeBrowser"/>
-          <include name="varifyWhetherUserIsAbleToSearchAdminUsers"/>
+          <include name="varifyWhetherUserIsAbleToAddNewPage"/>
+          <include name="varifyWhetherUserIsAbleToSearchNewProduct"/>
         </methods>
-      </class> <!-- loginScript.AdminUsersTest -->
+      </class> <!-- loginScript.ManagePagesTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

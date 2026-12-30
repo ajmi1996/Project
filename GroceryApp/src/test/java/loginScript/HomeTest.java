@@ -11,17 +11,20 @@ import pages.Loginpage;
 import utilities.ExcelUtilities;
 
 public class HomeTest extends Base{
+	
+	HomePage hp;
+	
+	
 @Test(description="User is trying to logout successfully from the homepage")
 public void varifyWhetherUserIsAbleToLogout() throws IOException {
 	Loginpage lp = new Loginpage(driver);
 	String uName = ExcelUtilities.readStringData(0,0,"LoginData");
 	String pass = ExcelUtilities.readStringData(0,1,"LoginData");
-	lp.TypeUserName(uName);
-	lp.TypePassword(pass);
-	lp.ClickLoginButton();
-	HomePage hp = new HomePage(driver);
+	lp.TypeUserName(uName).TypePassword(pass);
+	hp=lp.ClickLoginButton();
+	
 	hp.ClickAdminButton();
-	hp.ClickLogoutButton();
+	lp=hp.ClickLogoutButton();
 	String actualResult = lp.varifyLoginTextIsDisplayed();
 	String expectedResult="7rmart supermarket";
 	//String expectedResult="7rmart supermarke"; > Assertion fail
